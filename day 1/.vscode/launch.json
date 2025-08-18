@@ -1,0 +1,16 @@
+{
+    "configurations": [
+        {
+            "type": "msedge",
+            "name": "http://127.0.0.1:3002/day1/index1.html",
+            "request": "launch",
+            "url": "http://127.0.0.1:3002/day1/index1.html"
+        },
+        {
+            "type": "msedge",
+            "name": "http://127.0.0.1:3002/day1/index2.html",
+            "request": "launch",
+            "url": "http://127.0.0.1:3002/day1/index2.html"
+        }
+    ]
+}

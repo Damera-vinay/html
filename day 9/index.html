@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fiels set with Table Demo</title>
+</head>
+<body>
+    <h1>Demonstreting Fieldsets with Tables</h1>
+    <p>The example shows how fieldset can be used to group related tables and form elements</p>
+    <fieldset>
+        <legend>Personal Information</legend>
+        <table border="1">
+            <thead>
+               <tr>
+                <th colspan="2">Contact Details</th>
+               </tr>
+
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Full Name:</td>
+                    <td><input type="text" name="fullname" placeholder="Enter your full name" required></td>
+                </tr>
+                <tr>
+                    <tr>
+                        <td>Last Name:</td>
+                        <td><input type="text" name="last name" placeholder="Last name" required></td>
+                    </tr>
+                    <td>Email:</td>
+                    <td><input type="email" name="email" placeholder="Enter Email Address" required></td>
+                </tr>
+                <tr>
+                    <td>Phone :</td>
+                    <td><input type="tel" name="phone" placeholder="Enter Phone Number" required></td>
+                </tr>
+            </tbody>
+        </table>
+    </fieldset>
+</body>
+</html>

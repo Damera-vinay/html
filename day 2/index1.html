@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Presentational & Formatting</title>
+</head>
+<body>
+    <h1>HTML Presentational and Formatting Tags: An In-Depth Look</h1>
+    <p>This page provides an extensive demonstration of various HTML tags specifically designed for text formatting and presentation. It highlights how these tags influence the visual appearance and semantic meaning of content without relying on external CSS.</p>
+    <hr/>
+    <h2>Text Styling and Emphasis Tags</h2>
+    <p>These tags are used to apply common text styles like bold, italic, underline, and to convey different levels of emphasis or semantic meaning.</p>
+    <hr/>
+    <h3>Bold and Strong Emphasis</h3>
+    <p>This sentence contains text that is rendered in a <b>bold</b> font style using the b tag. The b tag is typically used for visually bolding text without adding any special semantic importance.</p>
+    <p>Conversely, this sentence has text that conveys <b>strong importance</b> using the strong tag. While it often renders as bold, its primary purpose is to indicate that the content is of greater importance or seriousness.</p>
+    <p>Consider using strong for keywords in a warning or critical information, and b for names in an article or product names that don't need semantic emphasis.</p>
+    <hr/>
+    <h3>Italic and Emphasis</h3>
+    <p>Here, we have text that is displayed in an <i>italic</i> font using the i tag. The i tag is generally used for text that needs to stand out visually, such as technical terms, foreign words, or thoughts.</p>
+    <p>This sentence showcases text that is <em>emphasized</em> using the em tag. The em tag adds semantic emphasis, implying that the content should be stressed or pronounced differently.</p>
+    <p>For instance, use em when you want to emphasize a word in a sentence to change its meaning, and i for titles of works or scientific names.</p>
+    <hr/>
+    <h3>Underlined and Inserted Text</h3>
+    <p>This text is <u>underlined</u> using the u tag. Historically, this was used for visual underlining, but it's now often discouraged for non-hyperlink text to avoid confusion. It can be used to represent text that is unarticulated but explicitly rendered as if underlined, such as misspellings.</p>
+    <p>This text is <ins>inserted</ins> using the ins tag. This tag semantically indicates content that has been added to a document, often rendered with an underline.</p>
+    <p>You can also specify a datetime attribute for ins to indicate when the content was <u>New content added on Jan 15, 2023.</u></p>
+    <hr/>
+    <h4>Strikethrough and Deleted Text</h4>
+    <p>This text is <s>struck-through</s> using the s tag. This tag indicates content that is no longer accurate or relevant, but should not be removed from the document. It's purely presentational.</p>
+    <p>This text is <del>deleted</del> using the del tag. This tag semantically indicates content that has been removed from a document, often rendered with a strikethrough.</p>
+    <p>Similar to ins, del can also have a datetime attribute:
+    <del>Old price: $29.99</del> New price: $24.99</p>
+    <hr>
+    <h5>Subscript and Superscript</h5>
+    <p>Chemical formulas often use subscripts, like H<sub>2</sub>O (water) where the '2' is a sub element.</p>
+    <p>Mathematical expressions or ordinal indicators use superscripts, such as E=mc<sup>2</sup> or 10<sup>th</sup>, where the ‘2’ and ‘th’ are sup elements.</p>
+    <h4>Marked (Highlighted) Text</h4>
+    <p>The mark tag is used to <mark>highlight</mark> or mark text that is of particular relevance in the context of the surrounding content, often rendered with a yellow background.</p>
+    <h4>Small Text</h4>
+    <p>This is normal text, and this is <small>small </small>using the small tag. It typically represents side comments, copyright, or legal disclaimers.</p>
+    <h4>Cited Work</h4>
+    <p>The cite tag is used to denote the title of a work. For example, as famously quoted from Hamlet by William Shakespeare, “To be or not to be, that is the question.”</p>
+    <p>Another example: The theory was first proposed in <cite>On the Origin of Species.</cite></p>
+    <hr>
+    <h3>Code, Variables, and Preformatted Text</h3>
+    <p>These tags are crucial for displaying programming code, user input, sample output, and preserving text formatting.</p>
+    <h4>Code Snippets</h4>
+    <p>For inline code, use the code tag. For example, to print "Hello, World!" in Python, you would use:<code>print("Hello, World!")</code></p>
+    <p>When defining a function in JavaScript:<code>function greet() { console.log("Hi!"); }</code></p>
+    <h4>Keyboard Input</h4>
+    <p>The kbd tag indicates user input, typically from a keyboard.To save a document, <kbd>press Ctrl + S.</kbd></p>
+    <p>To open the task manager on Windows, press <kbd>Ctrl + Shift + Esc.</kbd></p>
+    <h4>Sample Output</h4>
+    <p>The samp tag represents sample output from a computer program. If the command fails, you might see: <samp>Error: Permission denied.</samp></p>
+    <p>After a successful compilation, the console might display: <samp>Build successful (0 warnings, 0 errors).</samp></p>
+    <h4>Variables</h4>
+    <p>The var tag is used to define a variable in a mathematical expression or programming context.In the formula for the area of a circle, A = πr<sup>2</sup>, A represents the area and r represents the radius.</p>
+    <p>Another example: Let <samp>x</samp>  be the number of apples.</p>
+    <h4>Preformatted Text</h4>
+    <p>The pre tag preserves whitespace and line breaks exactly as they are written in the HTML source code, making it ideal for displaying code blocks or ASCII art.</p>
+    <pre>
+     function helloWorld(dat) {
+        if (data == null) {
+            return "No data";
+        }
+        return dta.length;
+    }
+
+    This is a simple  
+    multi-line  
+    text block.
+    </pre>
+    <hr>
+    <h4>Quotes and Blockquotes</h4>
+    <p>These tags are used for quoting text from other sources, distinguishing between short inline quotes and longer, block-level quotes.</p>
+    <h4>Short Quotes</h4>   
+    <p>The q tag is used for short, inline quotations.My friend said, <q>I’ll be there in five minutes!” before hanging up. Another common phrase is, “Actions speak louder than words</q></p>
+    <h4>Blockquotes</h4>
+    <p>The blockquote tag is used for longer quotations that are typically displayed as a block. It often includes a citation. <blockquote><q>Two roads diverged in a yellow wood,
+And sorry I could not travel both
+And be one traveler, long I stood
+And looked down one as far as I could To where it bent in the undergrowth;<br/><i>-Robert Frost, The Road Not Taken</i></q></blockquote></p>
+    <p>This blockquote demonstrates how a larger section of quoted text is rendered, typically with indentation, and can include a citation using the cite tag.</p>
+    <hr>
+    <h3>Semantic Text Elements (Beyond Basic Styling)</h3>
+    <p>These tags add specific semantic meaning to text, which can be useful for accessibility, search engines, and more precise data representation.</p>
+    <h4>Abbreviations and Acronyms</h4>
+    <p>The abbr tag is the standard  <abbr title="Hyper text markup language">HTML</abbr> used to define both abbreviations and acronyms. It’s important for providing the full, expanded form of a shortened word or phrase, which helps with accessibility and search engine optimization.</p>
+         
+
+
+
+</body>
+</html>

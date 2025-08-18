@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Forms Demonstretion</title>
+</head>
+
+<body>
+    <h2>HTML Forms Demonstretion</h2>
+    <h3>1. Contact Information</h3>
+    <fieldset>
+        <legend>Personal Information</legend>
+        <form action="https://example.com/submit" method="POST">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" placeholder="jhon Doe" required>
+            <br><br>
+
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" placeholder="examole@domain.com" required>
+            <br><br>
+
+            <label for="phone">Phone Number</label>
+            <input type="text" id="phone" name="phone" placeholder="123-456-7890" required>
+
+            <br><br>
+            <label for="Message">Your Message</label><br>
+            <textarea id="message" name="message" rows="4" cols="50" placeholder="Type your message here..."
+                required></textarea>
+            <br><br>
+            <input type="checkbox" id="subscribe" name="subscribe" value="yes">
+            <label for="checkbox">subscribe to our newsletter</label>
+            <br><br>
+            <input type="submit" value="Submit">
+            <input type="submit" value="Clear Form">
+        </form>
+    </fieldset>
+    <h2>2.User Registration Form</h2>
+    <fieldset>
+        <legend>Registration Form</legend>
+        <form action="https://example.com/register" method="POST">
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="username" placeholder="Enter your username" required>
+            <br><br>
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" placeholder="Enter your password" required>
+            <br><br>
+
+            <label for="confirm-password">Confirm Password:</label>
+            <input type="password" id="confirm-password" name="confirm-password" placeholder="Re-enter your password"
+                required>
+            <br><br>
+            <label for="Date of Birth">Date of Birth:</label>
+            <input type="Date" id="dob" name="dob" required><br><br>
+            <label for="redio ">Gender:</label><br>
+            <label for="male"> <input type="radio" id="radio" name="Gender" value="male" required>Male</label><br>
+            <label for="female"> <input type="radio" id="radio" name="Gender" value="male" required>Female</label><br>
+            <label for="other"> <input type="radio" id="radio" name="Gender" value="other" required>Other</label>
+            <br><br>
+            <label for="country">country</label>
+            <select name="country" id="country">
+                <option value="Select">Select your country</option>
+                <option value="USA">USA</option>
+                <option value="Canada">Canada</option>
+                <option value="india">India</option>
+            </select>
+            <br><br>
+            
+            <input type="checkbox" id="terms" name="terms" value="agree" required>
+            <label for="checkbox">I agree to the <a href="Terms and Conditions">Terms and Conditions</a></label>
+            <br><br>
+            <input type="submit" value="Register">
+        </form>
+    </fieldset>
+    <h2>Customer Feedback Survey</h2>
+    <fieldset>
+        <legend>Survey Information</legend>
+        <form action="https://example.com/Feedback"method="POST">
+           <label for="range">How satisfied are you with our service?</label><br>
+           <input type="range" id="range" name="range" min="1" max="10" value="5">5/10<br><br>
+           <label for="checkbox">Which Product have you Used?(Select all the apply)</label>
+           <br>
+           <input type="checkbox"id="product2" name="product" value="Product2">Product A<br>
+        <input type="checkbox"id="product2" name="product" value="Product2">Product B<br>
+           <input type="checkbox"id="product3" name="product" value="Product2">Product C<br>
+            <input type="checkbox"id="product4" name="product" value="Product2">Product D<br>
+        </form>
+    </fieldset>
+    <label for="please Select">How Often do you suggesttons for improvement</label><br>
+    <select name="please Select" id="">
+        <option value="Select">Select an option</option>
+        <option value="weekly">Weekly</option>
+        <option value="monthly">Monthly</option>
+        <option value="yearly">Yearly</option>
+    </select>
+    <br><br>
+    <label for="comment">Do you any suggestions for improvement</label>
+    <br>
+    <textarea name="comment" id="comment" rows="4" cols="50"></textarea>
+    <br><br>
+    <label for="radio" id="recommend" >How lickly are you to recommend us?</label>
+    <input type="radio" id="recommend" name="radio" value="yes" checked required>very likely <br>
+    <input type="radio" id="recommend" name="radio" value="yes" checked required>likely <br>
+    <input type="radio" id="recommend" name="radio" value="yes" checked required>Neutral <br>
+    <input type="radio" id="recommend" name="radio" value="yes" checked required>Unlickly<br>
+    <input type="radio" id="recommend" name="radio" value="yes" checked required>very Unlickly <br>
+    <br><br>
+    <input type="submit" value="Submit survey">
+
+   
+
+
+</body>
+
+</html>

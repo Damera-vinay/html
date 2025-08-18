@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML document with list</title>
+</head>
+
+<body>
+    <h1>Ordered and Nested Ordered Lists</h1>
+    <h3>Simple Ordered List</h3>
+    <p>This is a basic ordered list:</p>
+    <ol>
+        <li>First item</li>
+        <li>Second item</li>
+        <li>Third item</li>
+        <li>Fourth item</li>
+    </ol>
+    <h3>Nested Ordered List</h3>
+    <p>This demonstrates an ordered list containing another ordered list:</p>
+    <ol>
+        <li>Main Item A</li>
+        <ol>
+            <li>Sub-item A.1</li>
+            <li>Sub-item A.2</li>
+        </ol>
+        <li>Main Item B</li>
+        <ol>
+            <li>Sub-item B.1</li>
+            <li>Sub-item B.2</li>
+            <li>Sub-item B.3</li>
+        </ol>
+        <li>Main Item C</li>
+    </ol>
+    <h1>Unordered and Nested Unordered Lists</h1>
+    <h3>Simple Unordered List</h3>
+    <p>This is a basic unordered list:</p>
+    <ul>
+        <li>Item One</li>
+        <li>Item Two</li>
+        <li>Item Three</li>
+        <li>Item Four</li>
+    </ul>
+    <h3>Nested Unordered List</h3>
+    <P>This demonstrates an unordered list containing another unordered list:</P>
+    <ul>
+        <li>Main Category 1</li>
+        <ul>
+            <li>Sub-category 1.1</li>
+            <li>Sub-category 1.2</li>
+        </ul>
+        <li>Main Category 2</li>
+        <ul>
+            <li>Sub-category 2.1</li>
+            <li>Sub-category 2.2</li>
+            <li>Sub-category 2.3</li>
+        </ul>
+        <li>Main Category 3</li>
+    </ul>
+    <h1>Definition and Nested Definition Lists</h1>
+    <h3>Simple Definition List</h3>
+    <p>This is a basic definition list:</p>
+    <dl>
+        <dt>HTML</dt>
+        <dd>HyperText Markup Language. The standard markup language for creating web pages.</dd>
+        <dt>CSS</dt>
+        <dd>Cascading Style Sheets. Used for describing the presentation of a document written in HTML.</dd>
+        <dt>JavaScript</dt>
+        <dd>A programming language that enables interactive web pages.</dd>
+
+    </dl>
+    <h3>Nested Definition List</h3>
+    <p>This demonstrates a definition list containing another definition list within a definition description:</p>
+    <dl>
+        <dt>Web Technologies</dt>
+        <dd>A collection of tools and languages used to build websites and web applications.
+            <dl>
+                <dt>Frontend</dt>
+                <dd>Technologies that run in the user's browser, responsible for the user interface and experience.
+                    <dl>
+                        <dt>HTML</dt>
+                        <dd>Structure of content.</dd>
+                        <dt>CSS</dt>
+                        <dd>Styling of content.</dd>
+                        <dt>JavaScript</dt>
+                        <dd>Interactivity.</dd>
+
+                </dd>
+                <dt>Backend</dt>
+                <dd>Technologies that run on the server, handling data storage, logic, and security.</dd>
+            </dl>
+    </dl>
+    </dd>
+    <dl>
+        <dt>Databases</dt>
+        <dd>Organized collections of data.
+    </dl>
+    </dd>
+    </dt>
+    </dl>
+    <h2>Demonstration of HTML Lists and Their Attributes</h2>
+    <h4>Ordered Lists (&lt;ol&gt;)</h4>
+    <p>Ordered lists are used for items that need to be in a specific sequence. They have attributes to control their
+        numbering style and starting point.</p>
+    <h5>Default Ordered List (type="1")</h5>
+    <ol type="1">
+        <li>First default item</li>
+        <li>Second default item</li>
+        <li>Third default item</li>
+    </ol>
+    <h5>Ordered List with type attribute (Roman Numerals)</h5>
+    <ol type="I">
+        <li>First Roman numeral item</li>
+        <li>Second Roman numeral item</li>
+        <li>Third Roman numeral item</li>
+    </ol>
+    <h5>Ordered List with type attribute (Lowercase Letters)</h5>
+    <ol type="a">
+        <li>First lowercase letter item</li>
+        <li>Second lowercase letter item</li>
+        <li>Third lowercase letter item</li>
+    </ol>
+    <h5>Ordered List with start attribute</h5>
+    <ol type="5">
+        <li> Starts from five</li>
+        <li>. Six</li>
+        <li>Seven</li>
+    </ol>
+    <h5>Ordered List with reversed attribute</h5>
+    <ol start="3" reversed>
+        <li>Counts down to the last item</li>
+        <li>Second to last</li>
+        <li>Last item</li>
+    </ol>
+    <h5>Nested Ordered Lists with Mixed Attributes</h5>
+    <ol type="A">
+        <li>Main Task 1</li>
+             <ol type='i' start="3">
+            <li>Sub-task 1.1 (starts from 'i')</li>
+            <li> Sub-task 1.2</li>
+        </ol>
+        <li>Main Task 2</li>
+        <ol start="2" reversed>
+
+            <li>Sub-task 2.1 (reversed numbering)</li>
+            <li>Sub-task 2.2</li>
+        </ol>
+        <li>Main Task 3</li>
+    </ol>
+    <h5>Unordered Lists (&lt;ul&gt;)</h5>
+    <p>Unordered lists are used for items where the order does not matter.
+         The type attribute for &lt;ul&gt; (e.g., “disc”, “circle”, “square”) is deprecated in HTML5. Browsers usually render these with different bullet styles by default or via CSS.</p>
+     <h5>Default Unordered List (usually disc)</h5>
+     <ul>
+        <li>Item A</li>
+        <li>Item B</li>
+        <li>Item C</li>
+     </ul>
+     <h5>Nested Unordered Lists</h5>
+     <ul>
+        <li>Category Alpha</li>
+        <ul>
+            <li>Sub-category Alpha-1</li>
+            <li>Sub-category Alpha-2</li>
+        </ul>
+        <li>Category Beta</li>
+        <ul>
+            <li>Sub-category Beta-1</li>
+            <li>Sub-category Beta-2</li>
+            <li>Sub-category Beta-3</li>
+        </ul>
+        <li>Category Gamma</li>
+    </ul>
+    <h5>Defination Lists&lt;dl&gt;</h5>
+
+    
+</body>
+
+</html>
