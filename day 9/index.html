@@ -37,5 +37,214 @@
             </tbody>
         </table>
     </fieldset>
+
+    <fieldset>
+        <legend>Address Information</legend>
+        <table border="1">
+            <thead>
+            <tr>
+                <th colspan="2">Mailing Address</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Street</td>
+                <td><input type="address" name="street" placeholder="enter street" required></td>
+            </tr>
+            <tr>
+                <td>City:</td>
+                <td><input type="address" name="City" placeholder="enter city" required></td>
+            </tr>
+            <tr>
+                <td>State/Proviance</td>
+                <td><input type="address" name="State/Proviance"placeholder="enter state" required></td>
+            </tr>
+            <tr>
+                <td>postal Code:</td>
+                <td><input type="address" name="postal code" required></td>
+            </tr>
+            <tr>
+                <td>Country</td>
+                <td><input type="address" name="Country" required></td>
+            </tr>
+        </tbody>
+        </table>
+    </fieldset>
+    <fieldset>
+        <p>Plese list your last two employees</p>
+        <legend>Employee History</legend>
+        <table border="1">
+            <thead>
+                <tr>
+                    <th colspan="2">Most Recent Employee</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Company Name:</td>
+                    <td><input type="text" name="company name"></td>
+                </tr>
+                <tr>
+                    <td>Position:</td>
+                    <td><input type="text" name="Position:"></td>
+                </tr>
+                <tr>
+                    <td>Year Employeed</td>
+                    <td><input type="text" name="Year Employeed"></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <br>
+     
+        <table border="1">
+            <thead>
+                <tr>
+                    <th colspan="2">Privious Employee</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Company Name:</td>
+                    <td><input type="text" name="company name"></td>
+                </tr>
+                <tr>
+                    <td>Position:</td>
+                    <td><input type="text" name="Position:"></td>
+                </tr>
+                <tr>
+                    <td>Year Employeed</td>
+                    <td><input type="text" name="Year Employeed"></td>
+                </tr>
+            </tbody>
+        </table>
+
+    </fieldset><br>
+    <fieldset>
+        <legend>Submit Applicatrion</legend>
+        <table border="1">
+        <tr>
+            
+                <td>
+                <label for="checkbox" >
+                    <input type="checkbox" id="checkbox" name="terms" required>
+                    I agree all the information provided is correct
+                </label></td><br>
+                <tr>    <th><button>Submit application</button> <button>Clear Form</button></th>    
+                </tr>
+        </tr>
+        </table>
+    </fieldset>
+    <H2>HTML input Field Demonstretion</H2>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Dolor, non?</p>
+    <fieldset>
+        <legend>Text Input Types</legend>
+        <h4>Basic Text Input</h4>
+        <label for="text"> Text Input:</label>
+        <input type="text" name="text" id="text" placeholder="Enter text here" required>
+        <h4>Password Input</h4>
+        <label for="text"> Text Input:</label>
+        <input type="password" name="text" id="text" placeholder="Enter Password" required>
+        <h4>Mail Input:</h4>
+        <label for="text"> Text Input:</label>
+        <input type="mail to:" name="text" id="text" placeholder="example@domin.com" required>
+        <h4>Search Input</h4>
+        <label for="text"> Text Input:</label>
+        <input type="text" name="text input" id="text" placeholder="search..." required>
+        <h4>Basic Text Input</h4>
+        <label for="text"> URL Input:</label>
+        <input type="text" name="url" id="text" placeholder="http:/example.com" required>
+        <h4>Basic Text Input</h4>
+        <label for="text"> Teliphone Input:</label>
+        <input type="text" name="tel" id="text" placeholder="(123) 456 7890" required>
+    </fieldset>
+    <fieldset>
+        <legend>Numeric Input Types</legend>
+        <h4>Number Input</h4>
+        <label for="number">Number Input:</label>
+        <input type="text" name="number" id="number" placeholder="50" required>
+        <h4>Range Input</h4>
+        <label for="range">Range Input (slider):</label>
+        <input type="range" name="range" id="range" min="0" max="100" step="1" value="50">50<br>
+        </fieldset>
+
+    <fieldset>
+        <legend>Date and Time Input Types</legend>
+        <h4>Date Input</h4>
+        <label for="date">Date Input:</label>
+        <input type="date" name="date" id="date" required>
+        <h4>Time Input</h4>
+        <label for="time">Time Input:</label>
+        <input type="time" name="time" id="time" required>
+        <h4>Datetime Local Input</h4>
+        <label for="datetime-local">Datetime Local Input:</label>
+        <input type="datetime-local" name="datetime-local" id="datetime-local" required>
+        <h4>Month Input</h4>
+        <label for="month">Month Input:</label>
+        <input type="month" name="month" id="month" required>
+        <h4>Week Input</h4>
+        <label for="week">Week Input:</label>
+        <input type="week" name="week" id="week" required>
+    </fieldset>
+    <fieldset>
+        <legend>Selection Input Types</legend>
+        <h4>Checkbox Input</h4>
+        <label for="checkbox">Checkbox Input:</label><br>
+        <input type="checkbox" name="checkbox" id="checkbox" value="option1"> Reading<br>
+        <input type="checkbox" name="checkbox" id="checkbox" value="option2"> Sports<br>
+        <input type="checkbox" name="checkbox" id="checkbox" value="option3"> Music<br>
+
+        <h4>Radio Input</h4>
+        <label for="radio">Radio Input:</label><br>
+        <input type="radio" name="radio" id="radio1" value="option1" required> Male<br>
+        <input type="radio" name="radio" id="radio2" value="option2" required>Female<br>
+        <input type="radio" name="radio" id="radio3" value="option3" required> Other<br>
+
+        <h4>Colour Picker</h4>
+        <label for="color">Colour Picker:</label>
+        <input type="color" name="color" id="color" value="#0000FF" required>
+    </fieldset>
+    <fieldset>
+        <legend>Secial Input Types</legend>
+        <h4>File Input</h4>
+        <label for="file">File Input:</label>
+        <input type="file" name="file" id="file" accept=".jpg, .png, .pdf" required>
+        <h4>Multiple File input</h4>
+        <label for="file">Multiple File Input:</label>
+        <input type="file" name="file" id="file" accept=".jpg, .png, .pdf" multiple required>
+        <h4>Hidden Input(Not Visible)</h4>
+        <label for="hidden">Hidden Input:</label>
+        <input type="hidden" name="hidden" id="hidden" value="This is a hidden input">
+
+    </fieldset>
+    <fieldset>
+        <legend>Input Attribute Demonstretion</legend>
+        <h4>Required Attribute</h4>
+        <label for="required">Required Input:</label>
+        <input type="text" name="required" id="required" placeholder="This field is required" required>
+        <h4>Placeholder Attribute</h4>
+        <label for="placeholder">Placeholder Input:</label>
+        <input type="text" name="placeholder" id="placeholder" placeholder="Enter text here" required>
+        <h4>Disabled Attribute</h4>
+        <label for="disabled">Disabled Input:</label>
+        <input type="text" name="disabled" id="disabled" placeholder="This input is disabled" disabled>
+        <h4>Readonly Attribute</h4>
+        <label for="readonly">Readonly Input:</label>
+        <input type="text" name="readonly" id="readonly" placeholder="This input is readonly" readonly>
+        <h4>Autofocus Attribute</h4>    
+        <label for="autofocus">Autofocus Input:</label>
+        <input type="text" name="autofocus" id="autofocus" placeholder="This input is autofocus" autofocus>
+        <h4>Pattern Attribute</h4>
+        <label for="pattern">Pattern Input:</label>
+        <input type="text" name="pattern" id="pattern" placeholder="Enter text with specific pattern" pattern="[A-Za-z]{3,}" title="Three or more letters only" required>
+    </fieldset>
+    <fieldset>
+        <legend>Related Output </legend>
+        <h4>Output Element</h4>
+        <input type="text" id="output-input" placeholder="10" oninput="document.getElementById('output').value = this.value">+<input type="text">
+    </fieldset>
+
+
+
 </body>
 </html>
