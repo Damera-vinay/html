@@ -1,0 +1,86 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+#head{
+    height: 10vh;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+}
+#head>p{
+    font-size: 30px;
+    color: aliceblue;
+    display: flex;
+    padding: 15px;
+    font-weight: bold;
+}
+.lis{
+    display: flex;
+    color: rgb(200, 200, 200);
+    gap: 20px;
+    list-style: none;
+    padding: 20px;
+    font-weight: bold;
+    font-size: 20px; 
+}
+a{
+    color: white;
+    text-decoration: none;
+    
+}
+#Home{
+    background-image: url(./bk\ image.jpg);
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.he{
+    color: rgb(255, 255, 255);
+    font-weight: bolder;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 55px;
+}
+.pera{
+    color: rgb(255, 255, 255);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+    font-size: 30px;
+}
+.about{
+    width: 100%;
+ 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.contabout{
+          height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.left{
+background: url(./me.png);
+background-position: center;
+background-repeat: no-repeat;
+background-size: contain;
+    height: 90%;
+    width: 50%;
+   
+    
+}
+.rit{
+    height: 40%;
+    width: 50%;
+}

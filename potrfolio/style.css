@@ -1,0 +1,20 @@
+body{
+    background-color: rgba(159, 152, 122, 0.526);
+}
+
+h1{
+    color: blue;
+    font-size: 24px;
+    text-align: center;
+    margin: 20px}
+p{
+    color: rgb(1, 1, 1);
+    font-size: 16px;
+    line-height: 1.5;
+    margin: 10px 0;
+}
+nav{
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 10px;
+    background: right;
+}

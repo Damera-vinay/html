@@ -1,0 +1,111 @@
+section{
+    background-color: rgb(237, 239, 217);
+    border: 3px solid #4e0bf8;
+    box-sizing: border-box;
+    padding: 10px;
+}
+.ab{
+    color: brown;
+    font-family:'Times New Roman', Times, serif ;
+}
+.ac{
+    color: blue;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.ad{
+    color: rgb(8, 178, 39);
+    font-family: 'Courier New', Courier, monospace;
+}
+.ae{
+    color: rgb(244, 178, 24);
+    font-family: Arial, Helvetica, sans-serif;
+}
+.af{
+    color: rgb(133, 74, 197);
+    font-family:'Arial Narrow Bold', sans-serif;
+}
+.container{
+    background-color: rgb(229, 221, 221);
+    border: dashed #fb0d0d;
+    box-sizing: border-box;
+    padding: 15px;
+    margin: 10px;
+}
+.dived2{
+    background-color: rgb(255, 255, 255);
+    border: dotted  #04a336;
+    box-sizing: border-box;
+    padding: 15px;
+    margin: 1px;
+}
+.dived3{
+    background-color: rgb(255, 255, 255);
+    border: solid #fc9919;
+    box-sizing: border-box;
+    padding: 10px;
+    margin: 1px;
+}
+.dived4{
+    background-color: rgb(255, 255, 255);
+    border: solid#8c41c9;
+    box-sizing: border-box;
+    padding: 10px;
+    margin: 1px;
+}
+.dived5{
+    background-color: rgb(255, 255, 255);
+    border: solid #17178a;
+    box-sizing: border-box;
+    padding: 10px;
+    margin: 1px;
+}
+
+.dived10{
+    background-color: rgba(175, 200, 86, 0.482);
+    border: solid #f0f0f0;
+    box-sizing: border-box;
+    padding: 10px;
+    font-style: italic;
+}
+.dived20{
+    background-color: rgba(19, 207, 210, 0.758);
+    border: solid #f0f0f0;
+    box-sizing: border-box;
+    padding: 10px;
+    font-weight: bold;
+}
+.dived30{
+    background-color: rgba(38, 210, 19, 0.758);
+    border: solid #f0f0f0;
+    box-sizing: border-box;
+    padding: 10px;
+    text-decoration: underline;
+
+}
+.dived40{
+    background-color: rgba(210, 19, 38, 0.758);
+    border: solid #f0f0f0;
+    box-sizing: border-box;
+    padding: 10px;
+    text-transform: uppercase;
+}
+
+.dived51{
+    background-color: #2ea9de;
+    border: solid #f0f0f0;
+    box-sizing: border-box;
+    border-radius: 10px;
+    color: white;
+    padding: 20px;
+    height: 3cm;
+    width: 3cm;
+    text-align: center;
+    
+    
+}
+.dived53{
+    ba
+
+}
+
+

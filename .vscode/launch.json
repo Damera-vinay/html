@@ -5,6 +5,54 @@
             "name": "http://127.0.0.1:3000/day%208/index.html",
             "request": "launch",
             "url": "http://127.0.0.1:3000/day%208/index.html"
+        },
+        {
+            "type": "msedge",
+            "name": "http://127.0.0.1:3000/day 11/index.html",
+            "request": "launch",
+            "url": "http://127.0.0.1:3000/day 11/index.html"
+        },
+        {
+            "type": "msedge",
+            "name": "http://127.0.0.1:3000/day 12/index.html",
+            "request": "launch",
+            "url": "http://127.0.0.1:3000/day 12/index.html"
+        },
+        {
+            "type": "msedge",
+            "name": "http://127.0.0.1:3000/day%2012/index.html",
+            "request": "launch",
+            "url": "http://127.0.0.1:3000/day%2012/index.html"
+        },
+        {
+            "type": "msedge",
+            "name": "http://127.0.0.1:3000/day 13/index.html",
+            "request": "launch",
+            "url": "http://127.0.0.1:3000/day 13/index.html"
+        },
+        {
+            "type": "msedge",
+            "name": "http://127.0.0.1:3000/day 16/index.html",
+            "request": "launch",
+            "url": "http://127.0.0.1:3000/day 16/index.html"
+        },
+        {
+            "type": "msedge",
+            "name": "http://127.0.0.1:3000/day%2017/index.html",
+            "request": "launch",
+            "url": "http://127.0.0.1:3000/day%2017/index.html"
+        },
+        {
+            "type": "msedge",
+            "name": "http://127.0.0.1:3000/day 18/index.html",
+            "request": "launch",
+            "url": "http://127.0.0.1:3000/day 18/index.html"
+        },
+        {
+            "type": "msedge",
+            "name": "http://127.0.0.1:3002/day 21/index.html",
+            "request": "launch",
+            "url": "http://127.0.0.1:3002/day 21/index.html"
         }
     ]
 }

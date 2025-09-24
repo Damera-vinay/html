@@ -1,0 +1,65 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+#head{
+ border: 2px solid rgb(237, 237, 237);  
+ border-bottom: 2px solid rgb(176, 176, 176);
+ box-sizing: border-box;
+ background-color:white;
+    height: 90px;
+    width: 99%;
+    box-shadow: 20px 10px rgba(203, 198, 198, 0.181); 
+    text-align: center;
+    margin: auto;
+}
+.he{
+    padding-top: 20px;
+    font-size: 40px;
+    color: rgb(0, 0, 0);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.mai{
+    /* border: 5px solid rgb(220, 217, 217);   */
+    
+    box-sizing: border-box;
+       height: 65vh;
+       width: 98%;
+       box-shadow : 0px 1px 0px 2px rgb(235, 234, 234);
+       text-align: center;
+       margin: 20px;
+       padding: 20px;
+       border-top: 20px;
+}
+.divi{
+    height: 350px;
+    border: 10px solid rgb(255, 255, 255);
+    width: 190px;
+    box-shadow: 0px 0px 2px 2px rgb(213, 213, 213);
+    font-size: 30px;
+    color: rgb(0, 0, 0);
+    display: flex;
+    font-size: 20px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    float: left;
+    font-weight: bold;
+}
+.divi:hover{
+    background-color: rgb(249, 240, 240);
+    color: rgb(35, 23, 23);
+    transform: scale(1.1);
+    transition: 0.5s;
+}
+.div1{
+    height: 55vh;
+    width: 78%;
+    float: left;
+    border: 2px solid rgb(221, 219, 219);
+    
+    display: flex;
+}
